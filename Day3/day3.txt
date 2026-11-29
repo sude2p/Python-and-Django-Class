@@ -1,0 +1,63 @@
+
+git branch -M main
+git remote add origin https://github.com/username/repo-name.git
+git push -u origin main
+
+Topics covered
+- Lists and list operations
+- Indexing and slicing
+- Tuples and immutability
+- List and tuple unpacking
+- Object references and id()
+- List copying with .copy()
+- Logical operators: and, or, not
+
+
+Classwork 
+Program that:
+Stores five student names in a list.
+Displays all student names.
+Displays the first and last students using indexing.
+Displays the second and third students using slicing.
+Adds a new student using append().
+Inserts a student at index 1.
+Updates a student's name.
+Removes a student.
+Counts the total number of students.
+Creates a tuple containing student information.
+Unpacks the tuple into separate variables.
+Demonstrates the difference between references and .copy().
+Uses and, or, and not to evaluate student eligibility.
+
+
+Assignment: Student Information Management System
+Objective: Build a small Python program that manages student names and student information using lists, tuples, unpacking, memory references, and logical operators.
+Requirements
+Part A – Lists
+Create a list containing five student names.
+Display the complete list.
+Display the first and last student.
+Display the second and third students using slicing.
+Add two new students using append().
+Insert one student at index 1 using insert().
+Update one student's name using indexing.
+Remove one student using remove().
+Display the total number of students using len().
+Part B – Tuples
+Create a tuple containing a student's name, age, and city.
+Display the tuple.
+Access each element using indexing.
+Unpack the tuple into three separate variables.
+Display each variable.
+Part C – Memory References
+Assign the student list to another variable using =.
+Add a new student through the second variable.
+Display both variables and observe the result.
+Create a separate list using .copy().
+Add another student to the copied list.
+Display the original and copied lists.
+Part D – Logical Operators
+Create an age variable and a Boolean variable indicating whether the student has an identity card.
+Use and to check whether the student is at least 18 and has an identity card.
+Use or to check whether the student has either a student card or a membership card.
+Use not to reverse a Boolean value.

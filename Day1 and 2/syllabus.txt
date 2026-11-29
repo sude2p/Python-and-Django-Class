@@ -1,0 +1,31 @@
+Day 1: Variables, primitive types (int, float, str, bool, None), explicit type-casting, string 	immutability,sanitization methods (.strip(), .split(), .join()), and f-strings.
+
+Today's syllabus topics:
+Variables
+Primitive data types: int, float, str, bool, None
+Explicit type casting
+String immutability
+String sanitization: .strip(), .split(), .join()
+Formatted strings (f-strings)
+
+
+Classwork:
+
+Create a script 'user_input_sanitizer.py'. Take three raw string variables representing a full name (' john DOE '), email ('
+John.Doe@DOMAIN.com '), and phone (' +977-9841-000-111 '). Clean each variable, validate that the email contains '@' and
+'.', extract the username portion before the '@', and print a formatted summary card.
+
+
+
+
+output 
+Expected Student Console Output:
+========================================
+USER REGISTRATION CARD
+========================================
+Full Name : John Doe
+Email : john.doe@domain.com
+Username : john.doe
+Phone : +977-9841-000-111
+Valid : True
+
