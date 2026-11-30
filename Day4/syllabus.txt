@@ -1,0 +1,175 @@
+Introduction to Dictionaries
+
+
+
+Key-Value Pairs
+
+
+
+Characteristics of Dictionaries
+
+
+
+Creating Dictionaries
+
+
+
+Accessing Dictionary Values
+
+
+
+Using the get() Method
+
+
+
+Adding Dictionary Items
+
+
+
+Updating Dictionary Items
+
+
+
+Removing Dictionary Items (pop(), popitem(), clear())
+
+
+
+Dictionary Methods (keys(), values(), items(), update(), copy())
+
+
+
+Membership Checking in Dictionaries (in)
+
+
+
+Nested Dictionaries
+
+
+
+Accessing and Updating Nested Dictionary Values
+
+
+
+Introduction to Sets
+
+
+
+Characteristics of Sets
+
+
+
+Creating Sets and Empty Sets
+
+
+
+Set Uniqueness and Duplicate Values
+
+
+
+Set Methods (add(), update(), remove(), discard(), pop(), clear(), copy())
+
+
+
+Deduplication Using Set
+
+
+Converting Sets Back to List
+
+
+Membership Checking Using in
+
+Set Union (|, .union())
+
+Set Intersection (&, .intersection())
+
+Set Difference (-, .difference())
+
+List vs Tuple vs Dictionary vs Set
+
+Choosing the Correct Python Data Structure
+
+Practical Classwork: Student Management System
+
+Homework: Employee Information Management System
+
+
+Classwork
+Project: Student Information and Course Registration System
+Objective: Build a small Python program using dictionaries, nested dictionaries, sets, deduplication, and membership checking.
+Requirements
+Store information for multiple students using a nested dictionary.
+Display individual student details.
+Update a student's age.
+Add a new student.
+Store course registrations using sets.
+Remove duplicate course registrations. # use ids of students
+Check whether a student is registered for a course.
+Find students enrolled in both courses.
+Find students enrolled only in one course.
+
+
+
+Assignment: Employee Information Management System
+Build a Python program that manages employee information using dictionaries and sets.
+Requirements
+Create a dictionary containing at least three employees.
+Each employee should have:
+Employee ID
+Full name
+Age
+Department
+Salary
+Store employee information using a nested dictionary.
+Display the details of one employee.
+Update the salary of an employee.
+Add a new employee.
+Create a set containing employee email addresses.
+Remove duplicate email addresses using a set.
+Check whether a particular email address exists.
+Create two sets:
+Employees in the IT department.
+Employees in the HR department.
+Find employees working in both groups.
+Find employees working only in IT.
+Display the total number of unique email addresses using len().
+Additional challenge
+Use get() when accessing an optional employee field.
+Use discard() to safely remove an email.
+
+
+
+
+output:
+========== EMPLOYEE DETAILS ==========
+{'EMP001': {'name': 'Ram Sharma', 'age': 25, 'department': 'IT', 'salary': 50000, 'email': 'ram@gmail.com'}, ...}
+
+========== EMPLOYEE INFORMATION ==========
+Name: Ram Sharma
+Age: 25
+Department: IT
+Salary: 50000
+
+Updated Salary: 55000
+
+New Employee: {'name': 'Gita Karki', 'age': 24, 'department': 'HR', 'salary': 40000, 'email': 'gita@gmail.com'}
+
+Phone: Not Available
+
+========== EMAIL INFORMATION ==========
+Original Emails: ['ram@gmail.com', 'sita@gmail.com', 'hari@gmail.com', 'ram@gmail.com', 'gita@gmail.com', 'sita@gmail.com']
+Unique Emails: {'ram@gmail.com', 'sita@gmail.com', 'hari@gmail.com', 'gita@gmail.com'}
+Total Unique Emails: 4
+
+========== EMAIL CHECKING ==========
+Email Already Registered
+
+========== DEPARTMENT INFORMATION ==========
+IT Employees: {'Ram', 'Hari', 'Kiran'}
+HR Employees: {'Sita', 'Gita', 'Kiran'}
+Employees in Both Groups: {'Kiran'}
+Only IT Employees: {'Ram', 'Hari'}
+Only HR Employees: {'Sita', 'Gita'}
+
+Final Email Collection: {'ram@gmail.com', 'sita@gmail.com', 'hari@gmail.com', 'gita@gmail.com'}
+
+========== PROGRAM COMPLETED ==========
