@@ -1,0 +1,68 @@
+Day 5 – Today's topics
+- [ ] Introduction to conditional statements
+- [ ] Comparison operators
+- [ ] if statement
+- [ ] if-else statement
+- [ ] if-elif-else statement
+- [ ] Nested conditional statements
+- [ ] Logical operators: and, or, not
+- [ ] Combining multiple conditions
+- [ ] Truthy and falsy values
+- [ ] is None vs == None
+- [ ] Short-circuit evaluation
+- [ ] Ternary conditional expressions
+- [ ] Practical classwork: Student Eligibility and Grading System
+
+
+Objective
+Build a Python program that collects student information and determines whether the student is eligible for an examination, calculates their grade, and displays the result.
+Requirements
+The program should:
+Ask for the student's name.
+Ask for the student's age.
+Ask for examination marks.
+Ask whether the student has paid the examination fee.
+Check whether the student is eligible for the examination.(age should be above 18 and should pay fees)
+If eligible, determine their grade.
+If not eligible, display the reason.
+Use comparison operators, logical operators, and conditional statements.
+Use a ternary expression to display whether the student is an adult or minor.
+
+
+Sample input
+================================
+ STUDENT ELIGIBILITY SYSTEM
+================================
+Enter student name: Ram
+Enter student age: 20
+Enter examination marks: 85
+Has the examination fee been paid? (yes/no): yes
+
+
+Expected output
+---------- STUDENT DETAILS ----------
+Name: Ram
+Age: 20
+Age Status: Adult
+Marks: 85.0
+
+Examination Eligibility: Eligible
+Grade: A
+Result: PASS
+
+================================
+ PROGRAM COMPLETED
+================================
+
+
+Second test case
+Input:
+Enter student name: Sita
+Enter student age: 17
+Enter examination marks: 75
+Has the examination fee been paid? (yes/no): no
+Expected result:
+Examination Eligibility: Not Eligible
+Reason: Student must be at least 18 years old.
+Reason: Examination fee has not been paid.
+
