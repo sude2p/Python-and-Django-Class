@@ -61,8 +61,44 @@ Enter student name: Sita
 Enter student age: 17
 Enter examination marks: 75
 Has the examination fee been paid? (yes/no): no
+
+
 Expected result:
 Examination Eligibility: Not Eligible
 Reason: Student must be at least 18 years old.
 Reason: Examination fee has not been paid.
 
+
+
+
+Assignment: Employee Salary and Bonus Eligibility System
+Build a Python program that collects employee information and determines salary bonuses.
+Requirements:
+Ask for the employee's full name.
+Ask for the employee's age.
+Ask for their monthly salary.
+Ask for their years of experience.
+Ask whether they are a permanent employee (yes/no).
+Check whether the employee is eligible for a bonus.
+Calculate the bonus based on these rules:
+
+Conditions                                                              Bonus
+                                                
+Permanent employee with at least 5 years of experience                  20%
+
+Permanent employee with at least 2 years of experience                  10%
+Permanent employee with less than 2 years of experience                 5%
+Not a permanent employee                                               0%
+
+
+Display the employee's name, age, salary, experience and employment status.
+Calculate and display the bonus amount.
+Calculate and display the final salary (monthly salary + bonus).
+
+
+Additional requirements:
+Use if-elif-else.
+Use logical operators.
+Use a ternary expression to display whether the employee is an adult or minor.
+Validate that salary and years of experience are not negative.
+Use .strip() and .lower() to clean the user's input.
