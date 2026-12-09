@@ -115,15 +115,15 @@ age = int(raw_age)
 
 # Ask for examination marks.
 raw_marks = input("Enter your marks: ")
-marks = round(float(raw_marks),1)
+marks = round(float(raw_marks),2)
 
 # Ask whether the student has paid the examination fee.
 raw_paid_fee = input("Have you paid your Examination fee? Type yes/no(yes/no)")
-paid_fee = raw_paid_fee.strip().lower() == "yes"
+paid_fee = raw_paid_fee.strip().lower() == "yes" # true
 
-is_adult = age >= 18
+is_adult = age >= 18 # false
 age_status = "Adult" if age >= 18 else "Minor"
-is_eligible = age >= 18 and paid_fee
+is_eligible = age >= 18 and paid_fee # false
 
 print(" ---------- STUDENT DETAILS ----------")
 print(f"Name: {name}")

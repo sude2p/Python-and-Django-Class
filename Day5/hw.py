@@ -17,6 +17,8 @@ employee_years_experience = float(input("Enter Your Years Of Experience: "))
 # Ask whether they are a permanent employee (yes/no).
 employee_status = input("Are you a permanent employee? Enter (Yes/No): " ).strip().lower()
 is_adult = "Adult" if employee_age >= 18 else "Minor"
+
+
 if employee_status == "yes":
     status = "Permanent"
 else:
@@ -24,7 +26,7 @@ else:
 
 # Check whether the employee is eligible for a bonus.
 
-is_eligible = employee_status == "yes"
+is_eligible = employee_status == "yes" 
 
 print(f"Employee Name: {employee_name}")
 print(f"Employee Age: {employee_age}")
@@ -32,15 +34,14 @@ print(f"Employee Salary: {employee_monthly_salary}")
 print(f"Employee Experiece: {employee_years_experience}")
 print(f"Employee Status: {status}")
 
-if is_eligible:
+if is_eligible and status == "Permanent":
     if employee_years_experience >= 5:
         bonus_amount = employee_monthly_salary * 0.2
     elif employee_years_experience >= 2:
         bonus_amount = employee_monthly_salary * 0.1
     elif employee_years_experience < 2:
         bonus_amount = employee_monthly_salary * 0.05
-    else:
-        bonus_amount = employee_monthly_salary * 0.05
+    
     final_salary = employee_monthly_salary + bonus_amount
 
 else:
