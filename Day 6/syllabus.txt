@@ -92,6 +92,27 @@ AttendancePercentage= (PresentEmployees/TotalEmployees ) * 100
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Project requirements
 
 Build a Python program that allows users to:
