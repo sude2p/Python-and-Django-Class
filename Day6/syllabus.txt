@@ -118,6 +118,7 @@ Week 1 Final Project: CLI Student Management System
 Project requirements
 
 2. Project requirements
+
 Requirement 1: Main menu
 When the program starts, display the following menu:
 ==========================================
