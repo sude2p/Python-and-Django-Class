@@ -1,9 +1,9 @@
-students = [
-    {"student_id": 101, "full_name": "Ram Sharma", "age": 20, "marks": 85},
-    {"student_id": 102, "full_name": "Sita Thapa", "age": 21, "marks": 92},
-    {"student_id": 103, "full_name": "Hari Karki", "age": 19, "marks": 45},
-    {"student_id": 104, "full_name": "Gita Rai", "age": 22, "marks": 78},
-]
+# students = [
+#     {"student_id": 101, "full_name": "Ram Sharma", "age": 20, "marks": 85},
+#     {"student_id": 102, "full_name": "Sita Thapa", "age": 21, "marks": 92},
+#     {"student_id": 103, "full_name": "Hari Karki", "age": 19, "marks": 45},
+#     {"student_id": 104, "full_name": "Gita Rai", "age": 22, "marks": 78},
+# ]
 
 # for student in students:
 #     name = student["full_name"]
