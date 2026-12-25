@@ -186,15 +186,6 @@ The search should be case-insensitive when searching by name.
 If a student is found, display their complete information.
 If no student is found, display:
 Student not found.
-Requirement 5: Update student
-Allow users to update an existing student's information.
-Users should be able to update:
-Full name
-Age
-Course
-Marks
-The student ID should remain unchanged.
-If the student does not exist, display an appropriate error message.
 
 Requirement 4: Update student
 Allow users to update an existing student's information.
